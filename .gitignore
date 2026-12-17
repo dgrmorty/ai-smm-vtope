@@ -1,0 +1,10 @@
+.DS_Store
+.check/
+.netlify/
+node_modules/
+.env
+.env.*
+/*.zip
+/ai-smm-hero.png
+/topiki-tags.pdf
+/topiki.html
